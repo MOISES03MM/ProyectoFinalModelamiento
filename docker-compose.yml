@@ -19,12 +19,24 @@ services:
     depends_on:
       - db
     ports:
-      - "7040:8080" # Tu API corre en el 8080 dentro del contenedor
+      - "7040:8080"
     environment:
       - ConnectionStrings__DefaultConnection=Server=db;Port=3306;Database=booking_db;Uid=root;Pwd=TuPasswordFuerte123!;
       - Jwt__Key=TuClaveSuperSecretaDe32CaracteresMinimo
       - Jwt__Issuer=BookingEvents
       - Jwt__Audience=BookingUsers
+
+  # --- NUEVO SERVICIO FRONTEND ---
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: booking_frontend
+    depends_on:
+      - api
+    ports:
+      - "5173:80" # Mapeamos el puerto 80 de Nginx al 5173 de tu host
+    restart: always
 
 volumes:
   mysql_data:

@@ -1,0 +1,16 @@
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\bin\Debug\net9.0\BookingEventos.Application.deps.json
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\bin\Debug\net9.0\BookingEventos.Application.dll
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\bin\Debug\net9.0\BookingEventos.Application.pdb
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\bin\Debug\net9.0\BookingEventos.Domain.dll
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\bin\Debug\net9.0\BookingEventos.Domain.pdb
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.AssemblyInfo.cs
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.sourcelink.json
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingE.4A7724AE.Up2Date
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.dll
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\refint\BookingEventos.Application.dll
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\BookingEventos.Application.pdb
+C:\Users\PC\Desktop\cclonmodelamiento\SalonReserva\BookingEventos.Application\obj\Debug\net9.0\ref\BookingEventos.Application.dll

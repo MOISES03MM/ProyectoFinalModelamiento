@@ -31,5 +31,13 @@ namespace BookingEventos.Infrastructure.Repositories
             return await _dbContext.Usuarios
         .FirstOrDefaultAsync(u => u.Email == email);
         }
+
+
+        public async Task<List<Usuario>> GetByRolAsync(Rol rol)
+        {
+            return await _dbContext.Usuarios
+                .Where(u => u.Rol == rol)
+                .ToListAsync();
+        }
     }
 }

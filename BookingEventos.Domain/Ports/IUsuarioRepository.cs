@@ -10,5 +10,7 @@ namespace BookingEventos.Domain.Ports
         Task AgregarUsuario(Usuario usuario);// metodo para crear usuario
         Task<Usuario?> GetEmailAsync(string email);// metodo para obtener por emain
         Task<bool> existeUsuario(string email);//metodo para validar si existe un usuario con un gmail, para crear las cuentas
+
+        Task<List<Usuario>> GetByRolAsync(Rol rol);
     }
 }

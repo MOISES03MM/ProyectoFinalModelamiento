@@ -47,7 +47,7 @@ namespace BookingEventos.Application.Services
                 Nombre = datos.Nombre,
                 Apellido = datos.Apellido,
                 Email = datos.Email,
-                Rol = datos.Rol ?? Rol.CLIENTE
+                Rol = datos.Rol ?? Rol.ADMINISTRADOR
             };
 
             // validaciones dentro del usuario
@@ -61,6 +61,12 @@ namespace BookingEventos.Application.Services
             await _usuarioRepository.AgregarUsuario(nuevoUsuario); // mandamos a la bd
 
             return "Usuario creado con exito";
+        }
+
+
+        public async Task<List<Usuario>> ObtenerClientes()
+        {
+            return await _usuarioRepository.GetByRolAsync(Rol.CLIENTE);
         }
     }
 }

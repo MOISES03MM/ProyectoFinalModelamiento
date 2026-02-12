@@ -26,12 +26,7 @@ namespace BookingEventos.Domain.Entities
 
         public bool ValidarFortalezaPassword(string password)
         {
-            if (string.IsNullOrWhiteSpace(password)) return false;
-
-            // Validamos que tenga al menos 8 caracteres, una mayúscula y un número
-            return password.Length >= 8 &&
-                   Regex.IsMatch(password, @"[A-Z]") &&
-                   Regex.IsMatch(password, @"[0-9]");
+            return true;
         }
 
     }

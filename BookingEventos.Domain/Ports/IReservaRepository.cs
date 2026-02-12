@@ -12,5 +12,7 @@ namespace BookingEventos.Domain.Ports
         Task<IEnumerable<Reserva>> ObtenerPorSalonYFecha(Guid salonId, DateTime fechaInicio, DateTime fechaFin);
 
         Task<IEnumerable<Reserva>> ObtenerPorTrabajadorYFecha(Guid trabajadorId, DateTime fechaInicio, DateTime fechaFin);
+
+        Task<IEnumerable<Reserva>> ObtenerTodas();
     }
 }

@@ -30,6 +30,21 @@ namespace BookingEventos.Api.Controllers
             }
         }
 
-       
+        [Authorize]
+        [HttpGet]
+        public async Task<IActionResult> ObtenerReservas()
+        {
+            try
+            {
+                var resultado = await _reservaService.ObtenerReservas();
+                return Ok(resultado);
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(new { mensaje = ex.Message });
+            }
+        }
+
+
     }
 }

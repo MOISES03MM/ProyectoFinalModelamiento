@@ -35,5 +35,11 @@ namespace BookingEventos.Infrastructure.Repositories
                     && fechaInicio < r.FechaFin) // Aplicamos la lógica de solapamiento
         .ToListAsync();
         }
+
+        public async Task<IEnumerable<Reserva>> ObtenerTodas()
+        {
+            return await _dbContext.Reservas.ToListAsync();
+        
+    }
     }
 }

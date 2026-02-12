@@ -1,5 +1,6 @@
-﻿using BookingEventos.Application.Interfaces;
-using BookingEventos.Application.DTOs;
+﻿using BookingEventos.Application.DTOs;
+using BookingEventos.Application.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace BookingEventos.Api.Controllers
@@ -42,6 +43,14 @@ namespace BookingEventos.Api.Controllers
 
             // Devolvemos el token en un objeto JSON para que el cliente lo guarde
             return Ok(new { token = token });
+        }
+
+        [Authorize] // Solo el administrador logueado puede pedir esta lista
+        [HttpGet("clientes")]
+        public async Task<IActionResult> ObtenerClientes()
+        {
+            var clientes = await _usuarioService.ObtenerClientes();
+            return Ok(clientes);
         }
     }
 }

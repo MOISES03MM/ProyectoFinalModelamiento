@@ -4,7 +4,7 @@ using BookingEventos.Application.Interfaces;
 using BookingEventos.Application.Services;
 using BookingEventos.Domain.Ports;
 using BookingEventos.Infrastructure.Repositories;
-using BookingEventos.Infrastructure.Persistencia; // Asegúrate de que este sea el namespace de tu ApplicationDbContext
+using BookingEventos.Infrastructure.Persistencia;
 using Microsoft.EntityFrameworkCore;
 using System.Text;
 
@@ -63,6 +63,17 @@ builder.Services.AddScoped<ISalonRepository, SalonRepository>();
 builder.Services.AddScoped<IReservaRepository, ReservaRepository>();
 
 
+
+// --- AGREGAR EN SECCIÓN DE SERVICIOS ---
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowFrontend", policy =>
+    {
+        policy.WithOrigins("http://localhost:5173") // La URL de tu Front
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
 // --- 2. CONSTRUCCIÓN DE LA APP ---
 var app = builder.Build();
 
@@ -73,8 +84,8 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
-
+//app.UseHttpsRedirection();
+app.UseCors("AllowFrontend");
 // El orden es vital: ¿Quién eres? -> ¿Qué puedes hacer?
 app.UseAuthentication();
 app.UseAuthorization();
@@ -83,4 +94,23 @@ app.UseAuthorization();
 app.UseMiddleware<BookingEventos.Api.Middlewares.ExceptionMiddleware>();
 app.MapControllers();
 
+
+
+using (var scope = app.Services.CreateScope())
+{
+    var services = scope.ServiceProvider;
+    try
+    {
+        var context = services.GetRequiredService<ApplicationDbContext>(); // Cambia 'TuDbContext' por el nombre de tu contexto
+        if (context.Database.GetPendingMigrations().Any())
+        {
+            context.Database.Migrate();
+        }
+    }
+    catch (Exception ex)
+    {
+        var logger = services.GetRequiredService<ILogger<Program>>();
+        logger.LogError(ex, "Ocurrió un error al migrar la base de datos.");
+    }
+}
 app.Run();

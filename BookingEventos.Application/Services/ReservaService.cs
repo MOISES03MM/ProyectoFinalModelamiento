@@ -91,5 +91,10 @@ namespace BookingEventos.Application.Services
                 return $"Reserva creada con éxito. El monto total calculado es: ${nuevaReserva.MontoTotal}";
             
         }
+
+        public async Task<IEnumerable<Reserva>> ObtenerReservas()
+        {
+            return await _reservaRepository.ObtenerTodas();
+        }
     }
 }
