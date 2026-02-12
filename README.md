@@ -1,23 +1,23 @@
-Aquí tienes un README.md profesional y detallado. Está diseñado para que cualquier persona (o tú mismo mañana) pueda poner en marcha el sistema en cuestión de minutos sin complicaciones.
+# 🚀 Sistema de Reservas - BookingEventos
 
-Copia y pega este contenido en un archivo llamado README.md en la raíz de tu proyecto:
-BookingEventos API
+Este es un sistema **Fullstack** diseñado para la gestión de reservas de salones de eventos, permitiendo la asignación de staff (DJs y Bartenders) con validaciones de horarios y montos totales.
 
-Sistema profesional de gestión de reservas para eventos, construido con .NET 9/10, MySQL y Docker. Incluye validaciones de colisión de horarios para staff (DJs y Bartenders) y manejo centralizado de excepciones.
-Cómo correr el proyecto en una PC nueva
+## 🛠️ Tecnologías Utilizadas
 
-Para ejecutar este proyecto en otra computadora, asegúrate de tener instalado Docker Desktop y Git.
-1. Clonar el repositorio
+- **Backend:** .NET 9 (C#) con Arquitectura Hexagonal.
+- **Frontend:** React + Vite con Tailwind CSS.
+- **Base de Datos:** MySQL 8.0.
+- **Infraestructura:** Docker & Docker Compose.
 
-Abre una terminal y descarga el código:
-Bash
+---
 
-git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-cd BookingEventos
+## 📦 Despliegue con Docker
 
-2. Levantar los servicios con Docker
+El proyecto está completamente dockerizado. Para levantar todos los servicios (Base de Datos, API y Frontend), solo necesitas ejecutar el siguiente comando en la raíz del proyecto:
 
-Ejecuta el siguiente comando para construir la imagen de la API y levantar la base de datos MySQL:
-Bash
-
+```bash
 docker-compose up --build -d
+ENTRAR A LA BASE DE DATO
+docker exec -it mysql_booking mysql -u root -pbooking_db -p
+
+Contraseña: TuPasswordFuerte123!
