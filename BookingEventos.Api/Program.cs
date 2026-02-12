@@ -18,7 +18,7 @@ builder.Services.AddOpenApi();
 // CONFIGURACIÓN DE BASE DE DATOS (MySQL con Docker)
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
+  options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
 
 // CONFIGURACIÓN DE SEGURIDAD JWT
 var jwtKey = builder.Configuration.GetSection("Jwt:Key").Value;
@@ -70,8 +70,8 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowFrontend", policy =>
     {
         policy.WithOrigins("http://localhost:5173") // La URL de tu Front
-              .AllowAnyHeader()
-              .AllowAnyMethod();
+                  .AllowAnyHeader()
+           .AllowAnyMethod();
     });
 });
 // --- 2. CONSTRUCCIÓN DE LA APP ---
@@ -96,21 +96,33 @@ app.MapControllers();
 
 
 
+
+
+
 using (var scope = app.Services.CreateScope())
 {
     var services = scope.ServiceProvider;
-    try
+    var context = services.GetRequiredService<ApplicationDbContext>();
+    int retries = 5; // Reintentar 5 veces
+
+    while (retries > 0)
     {
-        var context = services.GetRequiredService<ApplicationDbContext>(); // Cambia 'TuDbContext' por el nombre de tu contexto
-        if (context.Database.GetPendingMigrations().Any())
+        try
         {
+            Console.WriteLine($"Intentando conectar a MySQL... (Intentos restantes: {retries})");
             context.Database.Migrate();
+            Console.WriteLine("¡Conexión exitosa! Tablas sincronizadas.");
+            break; // Si funciona, salimos del bucle
+        }
+        catch (Exception)
+        {
+            retries--;
+            if (retries == 0) Console.WriteLine("ERROR: No se pudo conectar a MySQL tras varios intentos.");
+            else Thread.Sleep(5000); // Esperar 5 segundos antes de reintentar
         }
     }
-    catch (Exception ex)
-    {
-        var logger = services.GetRequiredService<ILogger<Program>>();
-        logger.LogError(ex, "Ocurrió un error al migrar la base de datos.");
-    }
 }
+
+
+
 app.Run();

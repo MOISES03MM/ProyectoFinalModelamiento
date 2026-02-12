@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{49318BB2-4AAB-B15F-79ED-40D7B1406B05}|BookingEventos.Api\\BookingEventos.Api.csproj|c:\\users\\pc\\desktop\\cclonmodelamiento\\salonreserva\\bookingeventos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49318BB2-4AAB-B15F-79ED-40D7B1406B05}|BookingEventos.Api\\BookingEventos.Api.csproj|solutionrelative:bookingeventos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BBF63330-2743-3D1B-98F7-B08BFE5ADCE6}|BookingEventos.Application\\BookingEventos.Application.csproj|c:\\users\\pc\\desktop\\cclonmodelamiento\\salonreserva\\bookingeventos.application\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBF63330-2743-3D1B-98F7-B08BFE5ADCE6}|BookingEventos.Application\\BookingEventos.Application.csproj|solutionrelative:bookingeventos.application\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -103,10 +107,6 @@
       "RelativeMoniker": "D:0:0:{BBF63330-2743-3D1B-98F7-B08BFE5ADCE6}|BookingEventos.Application\\BookingEventos.Application.csproj|solutionrelative:bookingeventos.application\\dtos\\usuariologindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49318BB2-4AAB-B15F-79ED-40D7B1406B05}|BookingEventos.Api\\BookingEventos.Api.csproj|c:\\users\\pc\\desktop\\cclonmodelamiento\\salonreserva\\bookingeventos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49318BB2-4AAB-B15F-79ED-40D7B1406B05}|BookingEventos.Api\\BookingEventos.Api.csproj|solutionrelative:bookingeventos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{15903390-CCF3-BBE1-BEB7-8F222F1249E6}|BookingEventos.Domain\\BookingEventos.Domain.csproj|c:\\users\\pc\\desktop\\cclonmodelamiento\\salonreserva\\bookingeventos.domain\\bookingeventos.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{15903390-CCF3-BBE1-BEB7-8F222F1249E6}|BookingEventos.Domain\\BookingEventos.Domain.csproj|solutionrelative:bookingeventos.domain\\bookingeventos.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
@@ -198,11 +198,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 39,
+          "SelectedChildIndex": 17,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ReservaRepository.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Infrastructure\\Repositories\\ReservaRepository.cs",
               "RelativeDocumentMoniker": "BookingEventos.Infrastructure\\Repositories\\ReservaRepository.cs",
@@ -210,12 +210,11 @@
               "RelativeToolTip": "BookingEventos.Infrastructure\\Repositories\\ReservaRepository.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAQwCwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T05:04:06.912Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-12T05:04:06.912Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "IReservaRepository.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Domain\\Ports\\IReservaRepository.cs",
               "RelativeDocumentMoniker": "BookingEventos.Domain\\Ports\\IReservaRepository.cs",
@@ -223,12 +222,11 @@
               "RelativeToolTip": "BookingEventos.Domain\\Ports\\IReservaRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T05:03:48.799Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-12T05:03:48.799Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "UsuarioRepository.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Infrastructure\\Repositories\\UsuarioRepository.cs",
               "RelativeDocumentMoniker": "BookingEventos.Infrastructure\\Repositories\\UsuarioRepository.cs",
@@ -236,12 +234,11 @@
               "RelativeToolTip": "BookingEventos.Infrastructure\\Repositories\\UsuarioRepository.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAgwCkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T03:55:21.357Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-12T03:55:21.357Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "IUsuarioRepository.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Domain\\Ports\\IUsuarioRepository.cs",
               "RelativeDocumentMoniker": "BookingEventos.Domain\\Ports\\IUsuarioRepository.cs",
@@ -249,12 +246,11 @@
               "RelativeToolTip": "BookingEventos.Domain\\Ports\\IUsuarioRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T03:54:58.884Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-12T03:54:58.884Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "BookingEventos.Infrastructure.csproj",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Infrastructure\\BookingEventos.Infrastructure.csproj",
               "RelativeDocumentMoniker": "BookingEventos.Infrastructure\\BookingEventos.Infrastructure.csproj",
@@ -326,7 +322,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ReservaController.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\Controllers\\ReservaController.cs",
               "RelativeDocumentMoniker": "BookingEventos.Api\\Controllers\\ReservaController.cs",
@@ -334,12 +330,11 @@
               "RelativeToolTip": "BookingEventos.Api\\Controllers\\ReservaController.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAgwCQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-09T01:31:28.716Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-09T01:31:28.716Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "SalonController.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\Controllers\\SalonController.cs",
               "RelativeDocumentMoniker": "BookingEventos.Api\\Controllers\\SalonController.cs",
@@ -347,12 +342,11 @@
               "RelativeToolTip": "BookingEventos.Api\\Controllers\\SalonController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-09T01:30:45.238Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-09T01:30:45.238Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "DjController.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\Controllers\\DjController.cs",
               "RelativeDocumentMoniker": "BookingEventos.Api\\Controllers\\DjController.cs",
@@ -360,12 +354,11 @@
               "RelativeToolTip": "BookingEventos.Api\\Controllers\\DjController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-09T01:29:34.056Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-09T01:29:34.056Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "BartenderController.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\Controllers\\BartenderController.cs",
               "RelativeDocumentMoniker": "BookingEventos.Api\\Controllers\\BartenderController.cs",
@@ -373,12 +366,11 @@
               "RelativeToolTip": "BookingEventos.Api\\Controllers\\BartenderController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-09T01:14:48.045Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-09T01:14:48.045Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "UsuariosController.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\Controllers\\UsuariosController.cs",
               "RelativeDocumentMoniker": "BookingEventos.Api\\Controllers\\UsuariosController.cs",
@@ -386,8 +378,7 @@
               "RelativeToolTip": "BookingEventos.Api\\Controllers\\UsuariosController.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAUwCoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T17:18:39.092Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T17:18:39.092Z"
             },
             {
               "$type": "Document",
@@ -415,19 +406,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\Program.cs",
               "RelativeDocumentMoniker": "BookingEventos.Api\\Program.cs",
               "ToolTip": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\Program.cs",
               "RelativeToolTip": "BookingEventos.Api\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T16:33:01.994Z"
+              "WhenOpened": "2026-02-08T16:33:01.994Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Api\\appsettings.json",
               "RelativeDocumentMoniker": "BookingEventos.Api\\appsettings.json",
@@ -435,8 +427,7 @@
               "RelativeToolTip": "BookingEventos.Api\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-08T16:30:07.216Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T16:30:07.216Z"
             },
             {
               "$type": "Document",
@@ -464,7 +455,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "DjService.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\Services\\DjService.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\Services\\DjService.cs",
@@ -472,12 +463,11 @@
               "RelativeToolTip": "BookingEventos.Application\\Services\\DjService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:48:48.787Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T14:48:48.787Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "BartenderService.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\Services\\BartenderService.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\Services\\BartenderService.cs",
@@ -485,8 +475,7 @@
               "RelativeToolTip": "BookingEventos.Application\\Services\\BartenderService.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:48:38.488Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T14:48:38.488Z"
             },
             {
               "$type": "Document",
@@ -514,7 +503,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "IDjService.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\Interfaces\\IDjService.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\Interfaces\\IDjService.cs",
@@ -522,8 +511,7 @@
               "RelativeToolTip": "BookingEventos.Application\\Interfaces\\IDjService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:36:57.506Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T14:36:57.506Z"
             },
             {
               "$type": "Document",
@@ -563,7 +551,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "BartenderCreacionDto.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\DTOs\\BartenderCreacionDto.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\DTOs\\BartenderCreacionDto.cs",
@@ -571,12 +559,11 @@
               "RelativeToolTip": "BookingEventos.Application\\DTOs\\BartenderCreacionDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:29:28.136Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T14:29:28.136Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "DjCreacionDto.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\DTOs\\DjCreacionDto.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\DTOs\\DjCreacionDto.cs",
@@ -584,12 +571,11 @@
               "RelativeToolTip": "BookingEventos.Application\\DTOs\\DjCreacionDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:29:09.794Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T14:29:09.794Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "SalonCreacionDto.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\DTOs\\SalonCreacionDto.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\DTOs\\SalonCreacionDto.cs",
@@ -597,8 +583,7 @@
               "RelativeToolTip": "BookingEventos.Application\\DTOs\\SalonCreacionDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T14:28:56.42Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T14:28:56.42Z"
             },
             {
               "$type": "Document",
@@ -686,7 +671,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ReservaService.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\Services\\ReservaService.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\Services\\ReservaService.cs",
@@ -699,7 +684,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "IReservaService.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\Interfaces\\IReservaService.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\Interfaces\\IReservaService.cs",
@@ -707,12 +692,11 @@
               "RelativeToolTip": "BookingEventos.Application\\Interfaces\\IReservaService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T13:22:36.661Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T13:22:36.661Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "ReservaCreacionDto.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\DTOs\\ReservaCreacionDto.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\DTOs\\ReservaCreacionDto.cs",
@@ -720,12 +704,11 @@
               "RelativeToolTip": "BookingEventos.Application\\DTOs\\ReservaCreacionDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T13:17:30.007Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T13:17:30.007Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "UsuarioLoginDto.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\DTOs\\UsuarioLoginDto.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\DTOs\\UsuarioLoginDto.cs",
@@ -737,7 +720,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Domain\\Entities\\Usuario.cs",
               "RelativeDocumentMoniker": "BookingEventos.Domain\\Entities\\Usuario.cs",
@@ -745,12 +728,11 @@
               "RelativeToolTip": "BookingEventos.Domain\\Entities\\Usuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T12:27:42.002Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T12:27:42.002Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "UsuarioService.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\Services\\UsuarioService.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\Services\\UsuarioService.cs",
@@ -758,12 +740,11 @@
               "RelativeToolTip": "BookingEventos.Application\\Services\\UsuarioService.cs",
               "ViewState": "AgIAADIAAAAAAAAAAAAwwEQAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T12:30:18.856Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T12:30:18.856Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "IUsuarioService.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\Interfaces\\IUsuarioService.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\Interfaces\\IUsuarioService.cs",
@@ -771,12 +752,11 @@
               "RelativeToolTip": "BookingEventos.Application\\Interfaces\\IUsuarioService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T12:28:54.633Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T12:28:54.633Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "UsuarioRegistroDto.cs",
               "DocumentMoniker": "C:\\Users\\PC\\Desktop\\cclonmodelamiento\\SalonReserva\\BookingEventos.Application\\DTOs\\UsuarioRegistroDto.cs",
               "RelativeDocumentMoniker": "BookingEventos.Application\\DTOs\\UsuarioRegistroDto.cs",
@@ -784,8 +764,7 @@
               "RelativeToolTip": "BookingEventos.Application\\DTOs\\UsuarioRegistroDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T12:26:31.133Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T12:26:31.133Z"
             }
           ]
         }
